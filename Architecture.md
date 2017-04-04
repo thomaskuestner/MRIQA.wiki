@@ -1,5 +1,5 @@
 # Components
-The core of this tool give use the possibility that every feature is a component. Every developed component inheritance from the __Component__-class. A component is an observer, which can react on other observers.
+The core of this tool give use the possibility that every feature is a component. Every developed component inheritance from the __Component__-class. A component has one or more observer and one or more notifiers. When an component is finished it can notify all other oberservs which are observe this specific component with this specific observer.
 
 With this observer-based-model we have the possibility to build up a simple pipeline, where for example Component A does his procedure and notify all specific observers, which include Component B. Than Compnent B can proceed and notify all specific oberserver, wicht include Component C and so on.
 
