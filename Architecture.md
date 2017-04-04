@@ -1,6 +1,10 @@
 # Components
 The core of this tool give use the possibility that every feature is a component. Every developed component inheritance from the __Component__-class. A component is an observer, which can react on other observers.
 
-With this observer-based-model we have the possibility to build up a simple pipeline, as well as a complex pipeline with conditioned backloops.
+With this observer-based-model we have the possibility to build up a simple pipeline, where for example Component A does his procedure and notify all specific observers, which include Component B. Than Compnent B can proceed and notify all specific oberserver, wicht include Component C and so on.
 
 ![Simple Pipeline](img/simplepipeline.svg)
+
+We also can build a complex pipeline with conditioned backloops and multiple notfiers and observers. In this example Component D listen to a notifier of each component and do his work. And Component B observe his own notifier. In the case of a backloop, there has to be a breakup-condition otherwise it is a infinite loop.
+
+![Complex Pipeline](img/complexpipeline.svg)
