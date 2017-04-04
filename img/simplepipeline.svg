@@ -13,8 +13,8 @@
                 <text x="22" y="22" font-size="25" font-family="Arial">Observer</text>
             </g>
             <g transform="translate(402,33)">
-                <line x1="5" y1="0" x2="147" y2="0" style="fill:black; stroke:black; stroke-width:3"></line>
-                <path d="M 0 0, L 10 -10 ,L 10 10 Z" style="fill:black; stroke:black; stroke-width:1"/>
+                <line x1="5" y1="0" x2="147" y2="0" fill="black" stroke="black" stroke-width="3"></line>
+                <path d="M 0 0, L 10 -10 ,L 10 10 Z" fill="black" stroke="black" stroke-width="1"/>
                 <text x="40" y="-5" font-size="25" font-family="Arial">observe</text>
             </g>
         </g>
@@ -30,8 +30,8 @@
                 <text x="22" y="22" font-size="25" font-family="Arial">Observer</text>
             </g>
             <g transform="translate(402,33)">
-                <line x1="5" y1="0" x2="147" y2="0" style="fill:black; stroke:black; stroke-width:3"></line>
-                <path d="M 0 0, L 10 -10 ,L 10 10 Z" style="fill:black; stroke:black; stroke-width:1"/>
+                <line x1="5" y1="0" x2="147" y2="0" fill="black" stroke="black" stroke-width="3"></line>
+                <path d="M 0 0, L 10 -10 ,L 10 10 Z" fill="black" stroke="black" stroke-width="1"/>
                 <text x="40" y="-5" font-size="25" font-family="Arial">observe</text>
             </g>
         </g>
