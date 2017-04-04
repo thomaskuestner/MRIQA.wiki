@@ -2,14 +2,14 @@
 <svg xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg" width="1700" height="500">
     <g transform="translate(50,0)">
         <g transform="translate(25,175)">
-            <rect width="300" height="150" style="fill:#ffffff; stroke:black; stroke-width:3" />
+            <rect width="300" height="150" fill="white" stroke="black" stroke-width="3"/>
             <text x="25" y="85" font-size="40" font-family="Arial">Component A</text>
             <g transform="translate(250,20)">
-                <rect width="150" height="30" style="fill:#ffffff; stroke:black; stroke-width:3" />
+                <rect width="150" height="30" fill="white" stroke="black" stroke-width="3" />
                 <text x="33" y="22" font-size="25" font-family="Arial">Notifier</text>
             </g>
             <g transform="translate(-50,20)">
-                <rect width="150" height="30" style="fill:#ffffff; stroke:black; stroke-width:3" />
+                <rect width="150" height="30" fill="white" stroke="black" stroke-width="3" />
                 <text x="22" y="22" font-size="25" font-family="Arial">Observer</text>
             </g>
             <g transform="translate(402,33)">
@@ -19,14 +19,14 @@
             </g>
         </g>
         <g transform="translate(625,175)">
-            <rect width="300" height="150" style="fill:#ffffff; stroke:black; stroke-width:3" />
+            <rect width="300" height="150" fill="white" stroke="black" stroke-width="3" />
             <text x="25" y="85" font-size="40" font-family="Arial">Component B</text>
             <g transform="translate(250,20)">
-                <rect width="150" height="30" style="fill:#ffffff; stroke:black; stroke-width:3" />
+                <rect width="150" height="30" fill="white" stroke="black" stroke-width="3" />
                 <text x="33" y="22" font-size="25" font-family="Arial">Notifier</text>
             </g>
             <g transform="translate(-50,20)">
-                <rect width="150" height="30" style="fill:#ffffff; stroke:black; stroke-width:3" />
+                <rect width="150" height="30" fill="white" stroke="black" stroke-width="3" />
                 <text x="22" y="22" font-size="25" font-family="Arial">Observer</text>
             </g>
             <g transform="translate(402,33)">
@@ -36,14 +36,14 @@
             </g>
         </g>
         <g transform="translate(1225,175)">
-            <rect width="300" height="150" style="fill:#ffffff; stroke:black; stroke-width:3" />
+            <rect width="300" height="150" fill="white" stroke="black" stroke-width="3" />
             <text x="25" y="85" font-size="40" font-family="Arial">Component C</text>
             <g transform="translate(250,20)">
-                <rect width="150" height="30" style="fill:#ffffff; stroke:black; stroke-width:3" />
+                <rect width="150" height="30" fill="white" stroke="black" stroke-width="3" />
                 <text x="33" y="22" font-size="25" font-family="Arial">Notifier</text>
             </g>
             <g transform="translate(-50,20)">
-                <rect width="150" height="30" style="fill:#ffffff; stroke:black; stroke-width:3" />
+                <rect width="150" height="30" fill="white" stroke="black" stroke-width="3" />
                 <text x="22" y="22" font-size="25" font-family="Arial">Observer</text>
             </g>
         </g>
