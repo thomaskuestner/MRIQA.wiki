@@ -1,0 +1,35 @@
+# Pipeline
+Every Pipeline is defined in an XML-File which look like the following and is checked against an XSD-file during runtime. A Pipeline includes multiple [components](Components) which will be loaded dynamically.
+```xml
+<?xml version="1.0"?>
+<pipeline>
+    <component>
+        <name>jpeg_input</name>
+        <class>JpegInput</class>
+        <property>
+            <name>file_path</name>
+            <value>tmp/IMG_5946_b.JPG</value>
+        </property>
+    </component>
+    <component>
+        <name>gray_scale</name>
+        <class>GrayScale</class>
+    </component>
+    <component>
+        <name>rotate</name>
+        <class>Rotate</class>
+        <property>
+            <name>angle</name>
+            <value type="float">90</value>
+        </property>
+    </component>
+    <component>
+        <name>jpeg_output</name>
+        <class>JpegOutput</class>
+        <property>
+            <name>file_path</name>
+            <value>tmp/test.png</value>
+        </property>
+    </component>
+</pipeline>
+```
