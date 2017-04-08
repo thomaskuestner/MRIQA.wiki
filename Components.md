@@ -17,9 +17,9 @@ Every __component__ has a few methods to improve the useability.
 # Methods
 ## get_description()
 Returns a string in markdown syntax for describing the user how to use this component
+## get_parameters()
+Returns a parameter dictionary of a component. At least when their is no description maybe the parameters will give the user an idea of what can be done with this method.
 ## start()
 Every component has a start-method, but only when a component overrides this method the component can be at the beginning of a pipeline.
 
 Just start a pipeline to proceed.
-## get_parameters()
-Returns a parameter dictionary of a component. At least when their is no description maybe the parameters will give the user an idea of what can be done with this method.
