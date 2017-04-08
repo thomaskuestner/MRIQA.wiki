@@ -1,6 +1,6 @@
 # Pipeline
-The pipeline glues multiple [components](Components) together in the order they are listed. With the start of a pipeline the tool will execute a _start_-method from the first component and then the total pipeline is proceeded in, if not other defined, in one sequence.
-Every Pipeline is defined in an XML-File which look like the following and is checked against an XSD-file during runtime.
+The pipeline combines multiple [components](Components) in the order that they are listed. With the start of a pipeline the tool will execute a _start_-method from the first component and then the total pipeline is proceeded in, if not defined otherwise, in one sequence.
+Every Pipeline is defined in an XML-File which looks like the following and is checked against an XSD-file during runtime.
 ```xml
 <?xml version="1.0"?>
 <pipeline>
@@ -34,4 +34,4 @@ Every Pipeline is defined in an XML-File which look like the following and is ch
     </component>
 </pipeline>
 ```
-As soon your component is placed in the _components_-directory the process will dynamically load the needed components.
+As soon as your component is placed in the _components_-directory the process will dynamically load the needed components.
