@@ -1,5 +1,5 @@
 # Component
-Every component consists of a __name__, which is typically the python-modul in the _components_-directory of __MRIQA__ and a __class__, which is the class inside the modul. So it is possible to create modules with multiple classes. To make a component paramatarizable their can also be properties, which always need a __name__ and a depending __value__. Without any __type__-Attribute the __value__ will always be a string.
+Every __component__ consists of a __name__, which is typically the python-module in the _components_-directory and a __class__, which is the class inside the module. So it is possible to create modules with multiple classes. For a better useability you can set multiple __property__-elements with a __name__ and a depending __value__. Additionally you can add a __type__-attribute to the __value__-element to specify a type different from string, like _float_, _int_ and so on.
 
 A component looks like the following XML-File.
 ```xml
@@ -12,3 +12,14 @@ A component looks like the following XML-File.
     </property>
 </component>
 ```
+
+Every __component__ has a few methods to improve the useability.
+# Methods
+## get_description()
+Returns a string in markdown syntax for describing the user how to use this component
+## start()
+Every component has a start-method, but only when a component overrides this method the component can be at the beginning of a pipeline.
+
+Just start a pipeline to proceed.
+## get_parameters()
+Returns a parameter dictionary of a component. At least when their is no description maybe the parameters will give the user an idea of what can be done with this method.
