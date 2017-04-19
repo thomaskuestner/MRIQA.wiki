@@ -44,13 +44,38 @@ The __Condition__-component has the possibility to create multiple scenarios wit
 [[img/condition_component.png|alt=Condition component]]
 
 ### Properties
-You have multiple properties which create different scenarios
+You have multiple condition types which create different scenarios.
 * __counter__
 
     With _counter_ you make sure that a component runs __N__ times within a feedback loop before it runs through with the default pipeline.
     ```xml
     <property>
-        <name>counter</name>
+        <name>type</name>
+        <value>counter</value>
+    </property>
+    <property>
+        <name>value</name>
         <value type="int">N</value>
+    </property>
+    ```
+* __parameter__
+
+    With __parameter__ you can react on a specific parameter from the previous component. You have to define three properties: __name__, __operator__ and __value__. __name__ defines the parameter from the previous component, which we want to check. __operator__ defines how we want to compare(_gt_: greater than, _lt_: lower than, _ge_: greater or equal, _le_: lower or equal, _eq_: equal, _ne_: not equal). __value__ defines our value which we want out parameter to be compared to.
+    ```xml
+    <property>
+        <name>type</name>
+        <value>parameter</value>
+    </property>
+    <property>
+        <name>name</name>
+        <value>angle</value>
+    </property>
+    <property>
+        <name>operator</name>
+        <value>ge</value>
+    </property>
+    <property>
+        <name>value</name>
+        <value type="int">90</value>
     </property>
     ```
