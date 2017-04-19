@@ -26,5 +26,17 @@ Just start a pipeline to proceed.
 
 # Core-Components
 ## Condition
-
+The __Condition__-component has the possibility to create multiple scenarios within your pipeline. It's behavior is quite simple because it just gets the input data and pipe it through depending on a condition. If the condition is __true__ it will take the default way, otherwise it will notify all components which observer the other way.
 [[img/condition_component.png|alt=Condition component]]
+
+### Properties
+You have multiple properties which create different scenarios
+* counter
+
+    With counter you make sure that a component runs __N__ times within a feedback loop, before it runs through with the default pipeline.
+    ```xml
+    <property>
+        <name>counter</name>
+        <value type="int">N</value>
+    </property>
+    ```

@@ -9,6 +9,6 @@ We can also build complex pipelines with conditioned feedbacks and multiple noti
 
 [[img/multiplenotifiersobservers.png|alt=Multiple notifiers and observer pipeline]]
 
-You can also create a feedback loop with Components(see [Condition-Component](Components#condition)) by adding custom observers like the following. Component A gets notified by Component B and and starts again.
+You can also create a feedback loop with Components(see [Condition-Component](Components#condition)) by adding custom observers like the following. Component A gets notified by Component B and and starts again with the edited data.
 
 [[img/feedback.png|alt=Feedback pipeline]]
