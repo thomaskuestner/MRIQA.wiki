@@ -3,8 +3,12 @@ The core of this tool gives us the possibility that every feature is a component
 
 With this observer-based-model we have the possibility to build up a simple pipeline in which for example a procedure for component A notifies all specific observers which include Component B. Then, Component B can proceed and notify all specific observers which include Component C, and so on.
 
-[[img/simplepipeline.png|alt=Simple Pipeline]]
+[[img/simplepipeline.png|alt=Simple pipeline]]
 
-We can also build a complex pipeline with conditioned feedbacks and multiple notifiers and observers. In this example, Component A follows a notifier of each component and functions on its own while Component B observes its own notifier. In the case of a feedback, there has to be a breakup-__condition__ . Otherwise, it is an infinite loop. Additionally, a __break__ can be added  between components, which is useful for feedbacks because otherwise every loop (and also the next component) gets notified or if a pipeline needs user input before continuing.
+We can also build complex pipelines with conditioned feedbacks and multiple notifiers and observers. In the following you can see an example for multiple notifiers and observers. It's the same pipeline like above with an additional Component D which observers each component. Component D might be a log server which organize log messages from all components.
 
-[[img/complexpipeline.png|alt=Complex Pipeline]]
+[[img/multiplenotifiersobservers.png|alt=Multiple notifiers and observer pipeline]]
+
+You can also create a feedback loop with Components(see [Condition-Component](Components#Condition)) by adding custom observers like the following. Component A gets notified by Component B and and starts again.
+
+[[img/feedback.png|alt=Feedback pipeline]]

@@ -23,3 +23,6 @@ Returns a parameter dictionary of a component. At least when there is no descrip
 Every component has a start-method, but only when a component overrides this method the component can be at the beginning of a pipeline.
 
 Just start a pipeline to proceed.
+
+# Core-Components
+## Condition
