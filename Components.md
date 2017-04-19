@@ -13,8 +13,21 @@ A component looks like the following XML-File.
 </component>
 ```
 
-Every __component__ has a few methods to improve the useability.
+For creating feedback loops and more complex pipelines you can set additional properties within the component-node.
+* __id__
+
+    is needed to add custom components
+
+* __additional_component__
+
+    is a list of _ids_ which add additional components to a component
+
+* __autoglue__
+
+    the default value value for __autoglue__ is _true_ and gives you the possibility to create a default/straight pipeline. If you want to add additional parallel pipelines you can set autoglue to _false_ and you're component will not be part of your default/straight pipeline.
+
 # Methods
+Every __component__ has a few methods to improve the useability.
 ## get_description()
 Returns a string in markdown syntax for describing the user how to use this component
 ## get_parameters()
