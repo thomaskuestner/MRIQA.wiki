@@ -26,3 +26,5 @@ Just start a pipeline to proceed.
 
 # Core-Components
 ## Condition
+
+[[img/condition_component.png|alt=Condition component]]
