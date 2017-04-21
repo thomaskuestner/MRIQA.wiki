@@ -20,7 +20,18 @@ For creating feedback loops and more complex pipelines you can set additional pr
 
 * __additional_component__
 
-    is a list of _ids_ which add additional components to a component
+    has two child nodes. __id__ to specify which additional component should be added and an optional child node __notifier__ when you want to add not the default (output_notifier) notifier. 
+
+    For example the following will add the component with __id__ _parameter_component_ and __notifier__ _condition_ and a component with __id__ _gray_scale_ and default __notifier__ _output_.
+    ```xml
+    <additional_component>
+        <id>parameter_condition</id>
+        <notifier>condition</notifier>
+    </additional_component>
+    <additional_component>
+        <id>gray_scale</id>
+    </additional_component>
+    ```
 
 * __autoglue__
 
