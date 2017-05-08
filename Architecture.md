@@ -12,3 +12,7 @@ We can also build complex pipelines with conditioned feedbacks and multiple noti
 You can also create a feedback loop with Components(see [Condition-Component](Components#condition)) by adding custom observers like the following. Component A gets notified by Component B and and starts again with the edited data.
 
 [[img/feedback.png|alt=Feedback pipeline]]
+
+And you have the possibility to start a parallel pipeline from one notifier.  A component runs in his own process and should therefore be using multiple cores of your CPU.
+
+[[img/parallel.png|alt=Parallel pipeline]]
