@@ -16,7 +16,7 @@ A component looks like the following XML-File.
 For creating feedback loops and more complex pipelines you can set additional properties within the component-node.
 * __id__
 
-    is needed to add custom components
+    is needed to add custom components and for referencing in the GUI
 
 * __additional_component__
 
