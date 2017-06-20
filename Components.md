@@ -109,6 +109,7 @@ The __Table__-component has the possibility to open a table with your defined da
 ### Properties
 * __type__
     With _type_ you can define if a table entry should be __append__ or __update__ (default: append) to the existing table.
+
     ```xml
     <property>
         <name>type</name>
@@ -117,6 +118,7 @@ The __Table__-component has the possibility to open a table with your defined da
     ```
 * __parameter_list__
     With _parameter_list_ you can define which parameters should be visualized in the table. If you like to add multiple parameters, you just have to comma-separate it. In the following example there will only be the values from angle visualized.
+
     ```xml
     <property>
         <name>parameter_list</name>
