@@ -90,3 +90,36 @@ You have multiple condition types which create different scenarios.
         <value type="int">90</value>
     </property>
     ```
+
+# Visualization-Component
+For the graphical user interface we implemented a few components which will be opened on a separate tab.
+## Table
+The __Table__-component has the possibility to open a table with your defined data in it. An easy usage is to just append the component to another and visualize all it's data. The default is that new entries will be appended to the list.
+```xml
+<component>
+    <id>table_visu</id>
+    <name>table</name>
+    <class>Table</class>
+    <autoglue>false</autoglue>
+    <additional_component>
+        <id>rotate</id>
+    </additional_component>
+</component>
+```
+### Properties
+* __type__
+    With _type_ you can define if a table entry should be __append__ or __update__ (default: append) to the existing table.
+    ```xml
+    <property>
+        <name>type</name>
+        <value>append</value>
+    </property>
+    ```
+* __parameter_list__
+    With _parameter_list_ you can define which parameters should be visualized in the table. If you like to add multiple parameters, you just have to comma-separate it. In the following example there will only be the values from angle visualized.
+    ```xml
+    <property>
+        <name>parameter_list</name>
+        <value>angle</value>
+    </property>
+    ```
