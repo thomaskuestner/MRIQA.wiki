@@ -90,6 +90,8 @@ You have multiple condition types which create different scenarios.
         <value type="int">90</value>
     </property>
     ```
+## Combine
+The __Combine__-component can gather information of multiple parallel components to one data package. It will combine all package dictionaries together, so it is important, that every component adds a unique key to the package dictionary, otherwise you can't be sure which information you'll get.
 
 # Visualization-Component
 For the graphical user interface we implemented a few components which will be opened on a separate tab.
