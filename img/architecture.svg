@@ -1,45 +1,36 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg" width="1600" height="700">
+<svg xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg" width="1400" height="1050">
     <g transform="translate(50,50)">
-        <rect width="1500" height="600" fill="white" stroke="black" stroke-width="3" />
-        <text x="20" y="100" font-size="100" font-family="Arial">GUI</text>
-        <g transform="translate(125,350)">
-            <rect width="1300" height="200" fill="white" stroke="black" stroke-width="3" />
-            <text x="530" y="130" font-size="100" font-family="Arial">Core</text>
+        <g>
+            <rect width="1300" height="450" fill="white" stroke="black" stroke-width="3"></rect>
+            <text x="30" y="70" font-size="50" font-family="TeX Gyre Termes">Layer 1</text>
+            <g transform="translate(50,100)">
+                <rect width="600" height="300" fill="white" stroke="black" stroke-width="3" />
+                <text x="200" y="190" font-size="100" font-family="TeX Gyre Termes">GUI</text>
+            </g>
         </g>
-        <g transform="translate(100,150)">
-            <rect width="150" height="150" fill="white" stroke="black" stroke-width="3" />
-            <line x1="75" y1="150" x2="75" y2="200" fill="black" stroke="black" stroke-width="3"></line>
-            <text x="-40" y="110" font-size="25" font-family="Arial" transform="rotate(-45 20,40)">Component A</text>
+        <g transform="translate(0,500)">
+            <rect width="1300" height="450" fill="white" stroke="black" stroke-width="3"></rect>
+            <text x="30" y="70" font-size="50" font-family="TeX Gyre Termes">Layer 2</text>
+            <g transform="translate(50,100)">
+                <rect width="600" height="300" fill="white" stroke="black" stroke-width="3" />
+                <text x="180" y="190" font-size="100" font-family="TeX Gyre Termes">Core</text>
+            </g>
+            <g transform="translate(750,125)">
+                <rect width="500" height="250" fill="white" stroke="black" stroke-width="3" />
+                <text x="100" y="150" font-size="80" font-family="TeX Gyre Termes">Pipelines</text>
+            </g>
         </g>
-        <g transform="translate(300,150)">
-            <rect width="150" height="150" fill="white" stroke="black" stroke-width="3" />
-            <line x1="75" y1="150" x2="75" y2="200" fill="black" stroke="black" stroke-width="3"></line>
-            <text x="-40" y="110" font-size="25" font-family="Arial" transform="rotate(-45 20,40)">Component B</text>
-        </g>
-        <g transform="translate(500,150)">
-            <rect width="150" height="150" fill="white" stroke="black" stroke-width="3" />
-            <line x1="75" y1="150" x2="75" y2="200" fill="black" stroke="black" stroke-width="3"></line>
-            <text x="-40" y="110" font-size="25" font-family="Arial" transform="rotate(-45 20,40)">Component C</text>
-        </g>
-        <g transform="translate(700,150)">
-            <rect width="150" height="150" fill="white" stroke="black" stroke-width="3" />
-            <line x1="75" y1="150" x2="75" y2="200" fill="black" stroke="black" stroke-width="3"></line>
-            <text x="-40" y="110" font-size="25" font-family="Arial" transform="rotate(-45 20,40)">Component D</text>
-        </g>
-        <g transform="translate(900,150)">
-            <rect width="150" height="150" fill="white" stroke="black" stroke-width="3" />
-            <line x1="75" y1="150" x2="75" y2="200" fill="black" stroke="black" stroke-width="3"></line>
-            <text x="-40" y="110" font-size="25" font-family="Arial" transform="rotate(-45 20,40)">Component E</text>
-        </g>
-        <g transform="translate(1100,150)">
-            <rect width="150" height="150" fill="white" stroke="black" stroke-width="3" />
-            <line x1="75" y1="150" x2="75" y2="200" fill="black" stroke="black" stroke-width="3"></line>
-            <text x="-40" y="110" font-size="25" font-family="Arial" transform="rotate(-45 20,40)">Component F</text>
-        </g>
-        <g transform="translate(1300,150)">
-            <rect width="150" height="150" fill="white" stroke="black" stroke-width="3" stroke-dasharray="10,5" />
-            <line x1="75" y1="150" x2="75" y2="200" fill="black" stroke="black" stroke-width="3"></line>
+        <g>
+            <g transform="translate(250,400)">
+                <path d="M 0,0 L 0,200" stroke="black" fill="none" stroke-width="3"></path>
+            </g>
+            <g transform="translate(450,400)">
+                <path d="M 0,0 L 0,75 L 550,75 L 550,225" stroke="black" fill="none" stroke-width="3"></path>
+            </g>
+            <g transform="translate(650,750)">
+                <path d="M 0,0 L 100,0" stroke="black" fill="none" stroke-width="3"></path>
+            </g>
         </g>
     </g>
 </svg>

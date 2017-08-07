@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg" width="2100" height="1450">
+    <g transform="translate(50,100)">
+        <rect width="600" height="300" fill="white" stroke="black" stroke-width="3" />
+        <text x="110" y="190" font-size="100" font-family="TeX Gyre Termes">Condition</text>
+    </g>
+    <g transform="translate(750,100)">
+        <rect width="600" height="300" fill="white" stroke="black" stroke-width="3" />
+        <text x="105" y="190" font-size="100" font-family="TeX Gyre Termes">Combine</text>
+    </g>
+    <g transform="translate(1450,100)">
+        <rect width="600" height="300" fill="white" stroke="black" stroke-width="3" />
+        <text x="250" y="190" font-size="100" font-family="TeX Gyre Termes">...</text>
+    </g>
+    <g transform="translate(400,600)">
+        <rect width="600" height="300" fill="white" stroke="black" stroke-width="3" />
+        <text x="80" y="190" font-size="100" font-family="TeX Gyre Termes">Component</text>
+    </g>
+    <g transform="translate(1300,600)">
+        <rect width="600" height="300" fill="white" stroke="black" stroke-width="3" />
+        <text x="40" y="190" font-size="85" font-family="TeX Gyre Termes">LogComponent</text>
+    </g>
+    <g transform="translate(400,1100)">
+        <rect width="600" height="300" fill="white" stroke="black" stroke-width="3" />
+        <text x="20" y="190" font-size="85" font-family="TeX Gyre Termes">BaseComponent</text>
+    </g>
+
+    <g>
+        <g transform="translate(350,400)">
+            <path d="M 0,0 L 0,100 L 325,100 L 325,200" stroke="black" fill="none" stroke-width="3"></path>
+            <path d="M 0,0 L 30,30 L -30,30" stroke="black" fill="black" stroke-width="1"></path>
+        </g>
+        <g transform="translate(1050,400)">
+            <path d="M 0,0 L 0,100 L -325,100 L -325,200" stroke="black" fill="none" stroke-width="3"></path>
+            <path d="M 0,0 L 30,30 L -30,30" stroke="black" fill="black" stroke-width="1"></path>
+        </g>
+        <g transform="translate(1750,400)">
+            <path d="M 0,0 L 0,150 L -800,150 L -800,200" stroke="black" fill="none" stroke-width="3"></path>
+            <path d="M 0,0 L 30,30 L -30,30" stroke="black" fill="black" stroke-width="1"></path>
+        </g>
+        <g transform="translate(700,900)">
+            <path d="M 0,0 L 0,200" stroke="black" fill="none" stroke-width="3"></path>
+            <path d="M 0,0 L 30,30 L -30,30" stroke="black" fill="black" stroke-width="1"></path>
+        </g>
+        <g transform="translate(1600,900)">
+            <path d="M 0,0 L 0,100 L -725,100 L -725,200" stroke="black" fill="none" stroke-width="3"></path>
+            <path d="M 0,0 L 30,30 L -30,30" stroke="black" fill="black" stroke-width="1"></path>
+        </g>
+    </g>
+</svg>
