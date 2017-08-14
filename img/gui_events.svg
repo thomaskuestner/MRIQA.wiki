@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg" width="3600" height="1350">
+    <g transform="translate(50,50)">
+        <g transform="translate(850,0)">
+            <rect width="400" height="100" fill="white" stroke="black" stroke-width="3" />
+            <text x="10" y="80" font-size="85" font-family="TeX Gyre Termes">WS-Server</text>
+        </g>
+        <g transform="translate(0,250)">
+            <g>
+                <rect width="700" height="700" fill="white" stroke="black" stroke-width="3" />
+                <text x="40" y="120" font-size="100" font-family="TeX Gyre Termes">Package</text>
+            </g>
+            <g transform="translate(25,175)">
+                <rect width="650" height="500" fill="white" stroke="black" stroke-width="3" />
+                <text x="10" y="80" font-size="85" font-family="TeX Gyre Termes">ID: x</text>
+                <text x="10" y="180" font-size="85" font-family="TeX Gyre Termes">Component: A</text>
+                <text x="10" y="280" font-size="85" font-family="TeX Gyre Termes">Data: [...</text>
+                <text x="240" y="380" font-size="85" font-family="TeX Gyre Termes">...</text>
+                <text x="240" y="480" font-size="85" font-family="TeX Gyre Termes">...]</text>
+            </g>
+        </g>
+        <g transform="translate(1400,150)">
+            <g>
+                <rect width="850" height="900" fill="white" stroke="black" stroke-width="3" />
+                <text x="40" y="120" font-size="100" font-family="TeX Gyre Termes">MessageCollection</text>
+            </g>
+            <g transform="translate(50,170)">
+                <rect width="750" height="110" fill="white" stroke="black" stroke-width="3" />
+                <text x="210" y="80" font-size="85" font-family="TeX Gyre Termes">package_1</text>
+            </g>
+            <g transform="translate(50,285)">
+                <rect width="750" height="110" fill="white" stroke="black" stroke-width="3" />
+                <text x="210" y="80" font-size="85" font-family="TeX Gyre Termes">package_2</text>
+            </g>
+            <g transform="translate(50,400)">
+                <rect width="750" height="110" fill="white" stroke="black" stroke-width="3" />
+                <text x="210" y="80" font-size="85" font-family="TeX Gyre Termes">package_3</text>
+            </g>
+            <g transform="translate(50,515)">
+                <rect width="750" height="110" fill="white" stroke="black" stroke-width="3" stroke-dasharray="15,5"/>
+                <text x="360" y="80" font-size="85" font-family="TeX Gyre Termes">...</text>
+            </g>
+        </g>
+        <g transform="translate(2700,0)">
+            <g transform="translate(50,170)">
+                <rect width="750" height="250" fill="white" stroke="black" stroke-width="3" />
+                <text x="150" y="80" font-size="85" font-family="TeX Gyre Termes">Component A</text>
+                <g transform="translate(50,110)">
+                    <rect width="650" height="110" fill="white" stroke="black" stroke-width="3"/>
+                    <text x="40" y="80" font-size="85" font-family="TeX Gyre Termes">componentEvent</text>
+                </g>
+            </g>
+            <g transform="translate(50,480)">
+                <rect width="750" height="250" fill="white" stroke="black" stroke-width="3" />
+                <text x="150" y="80" font-size="85" font-family="TeX Gyre Termes">Component B</text>
+                <g transform="translate(50,110)">
+                    <rect width="650" height="110" fill="white" stroke="black" stroke-width="3"/>
+                    <text x="40" y="80" font-size="85" font-family="TeX Gyre Termes">componentEvent</text>
+                </g>
+            </g>
+            <g transform="translate(50,800)">
+                <rect width="750" height="250" fill="white" stroke="black" stroke-width="3" stroke-dasharray="15,5"/>
+                <text x="350" y="130" font-size="85" font-family="TeX Gyre Termes">...</text>
+            </g>
+        </g>
+        <g transform="translate(700,600)">
+            <path d="M 0,0 L 740,0" fill="none" stroke="black" stroke-width="3"/>
+            <g transform="translate(748,0)">
+                <path d="M 0,0 L -30,30 L -30,-30 Z" fill="black" stroke="black"/>
+            </g>
+        </g>
+        <g transform="translate(2200,600) rotate(-25)">
+            <path d="M 0,0 L 650,0" fill="none" stroke="black" stroke-width="3"/>
+            <g transform="translate(660,0)">
+                <path d="M 0,0 L -30,30 L -30,-30 Z" fill="black" stroke="black"/>
+            </g>
+        </g>
+        <g transform="translate(2200,600) rotate(5)">
+            <path d="M 0,0 L 590,0" fill="none" stroke="black" stroke-width="3"/>
+            <g transform="translate(601,0)">
+                <path d="M 0,0 L -30,30 L -30,-30 Z" fill="black" stroke="black"/>
+            </g>
+        </g>
+        <g transform="translate(2200,600) rotate(25)">
+            <path d="M 0,0 L 660,0" fill="none" stroke="black" stroke-width="3" stroke-dasharray="15,5"/>
+            <g transform="translate(658,0)">
+                <path d="M 0,0 L -30,30 L -30,-30 Z" fill="black" stroke="black"/>
+            </g>
+        </g>
+        <g transform="translate(950,100)">
+            <path d="M 0,0 L 0,700" fill="none" stroke="black" stroke-width="3" />
+            <text x="-200" y="480" font-size="65" font-family="TeX Gyre Termes">1. send</text>
+            <text x="100" y="480" font-size="65" font-family="TeX Gyre Termes">2. trigger</text>
+            <text x="10" y="570" font-size="65" font-family="TeX Gyre Termes">onMessageEvent</text>
+        </g>
+        <g transform="translate(1770,-350)">
+            <text x="-200" y="480" font-size="65" font-family="TeX Gyre Termes">3. add to collection</text>
+        </g>
+        <g transform="translate(2550,-250)">
+            <text x="-200" y="480" font-size="65" font-family="TeX Gyre Termes">4. trigger</text>
+            <text x="-280" y="550" font-size="65" font-family="TeX Gyre Termes">componentEvent</text>
+        </g>
+        <g transform="translate(2900,-330)">
+            <text x="0" y="480" font-size="65" font-family="TeX Gyre Termes">5. execute method</text>
+        </g>
+    </g>
+</svg>

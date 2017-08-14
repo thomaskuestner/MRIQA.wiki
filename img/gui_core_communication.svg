@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg" width="2450" height="1350">
+    <g transform="translate(50,50)">
+        <g>
+            <rect width="600" height="300" fill="white" stroke="black" stroke-width="3" />
+            <text x="200" y="190" font-size="100" font-family="TeX Gyre Termes">GUI</text>
+        </g>
+        <g transform="translate(500,250)">
+            <rect width="400" height="100" fill="white" stroke="black" stroke-width="3" />
+            <text x="10" y="80" font-size="85" font-family="TeX Gyre Termes">WS-Server</text>
+        </g>
+    </g>
+    <g transform="translate(1800,50)">
+        <g>
+            <rect width="600" height="300" fill="white" stroke="black" stroke-width="3" />
+            <text x="200" y="190" font-size="100" font-family="TeX Gyre Termes">Core</text>
+        </g>
+        <g transform="translate(-300,250)">
+            <rect width="400" height="100" fill="white" stroke="black" stroke-width="3" />
+            <text x="10" y="80" font-size="85" font-family="TeX Gyre Termes">WS-Client</text>
+        </g>
+    </g>
+    <g transform="translate(1400,600)">
+        <g>
+            <rect width="700" height="700" fill="white" stroke="black" stroke-width="3" />
+            <text x="40" y="120" font-size="100" font-family="TeX Gyre Termes">Package</text>
+        </g>
+        <g transform="translate(25,175)">
+            <rect width="650" height="500" fill="white" stroke="black" stroke-width="3" />
+            <text x="10" y="80" font-size="85" font-family="TeX Gyre Termes">ID: x</text>
+            <text x="10" y="180" font-size="85" font-family="TeX Gyre Termes">Component: A</text>
+            <text x="10" y="280" font-size="85" font-family="TeX Gyre Termes">Data: [...</text>
+            <text x="240" y="380" font-size="85" font-family="TeX Gyre Termes">...</text>
+            <text x="240" y="480" font-size="85" font-family="TeX Gyre Termes">...]</text>
+        </g>
+    </g>
+    <g transform="translate(952,350)">
+        <path d="M 0 0 L 30 -30 L 30 30 Z" fill="black" stroke="black" />
+        <path d="M 5 0 L 550,0" fill="black" stroke="black" stroke-width="3" stroke-dasharray="15,5"/>
+        <path d="M 275 -100 L 275,400 L 450,400" fill="none" stroke="black" stroke-width="3"/>
+    </g>
+</svg>
